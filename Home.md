@@ -17,12 +17,14 @@ mac_arm [AutoHeart-macos-arm64-1.0.0.jar](https://github.com/kouheisatou/AutoHea
 ![2](https://user-images.githubusercontent.com/66210238/218418326-e21f7947-b412-4251-9478-55bb7cb528e7.gif)
 
 ### 3. 画像認識テスト  
+テストモードをONにして対象画像を正常に認識しているか確認する  
+BoundingBoxをクリックすると、そのパラメータの詳細が見ることができる  
 ![3](https://user-images.githubusercontent.com/66210238/218418294-9450f7db-985c-45c1-8227-e7f914c5f111.gif)
 
 ### 4. (Option) パラメータを変更  
 3でうまく対象を認識しない場合、パラメータを調節  
 `重み閾値` : 1に近づくほど判定が厳しくなる  
-`重み勾配許容度` : 0に近づくほど判定が厳しくなる
+`重み勾配許容度` : 0に近づくほど判定が厳しくなる  
 ![スクリーンショット 2023-02-13 17 58 02](https://user-images.githubusercontent.com/66210238/218414240-67651df5-5184-4a70-9c79-e53bc59af814.png)
 
 ### 5. 自動クリック開始  
