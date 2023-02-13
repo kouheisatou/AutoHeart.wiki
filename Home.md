@@ -14,10 +14,10 @@ mac_arm [AutoHeart-macos-arm64-1.0.0.jar](https://github.com/kouheisatou/AutoHea
 ![1](https://user-images.githubusercontent.com/66210238/218413929-fc1ebb78-305d-4a37-b833-663395696829.gif)
 
 ### 2. クリック対象画像をキャプチャ  
-![2](https://user-images.githubusercontent.com/66210238/218413961-c8f0fcd8-94d6-43a2-b6d2-b5d96baab42d.gif)
+![2](https://user-images.githubusercontent.com/66210238/218416661-2df14d51-d772-4d51-8f0e-87aa9f596458.gif)
 
 ### 3. 画像認識テスト  
-![3](https://user-images.githubusercontent.com/66210238/218414011-1ccac8e9-0c23-4fa2-a011-688455fd8448.gif)
+![3](https://user-images.githubusercontent.com/66210238/218416569-857fe694-bfd5-44ad-87db-9e058bb396a6.gif)
 
 ### 4. (Option) パラメータを変更  
 3でうまく対象を認識しない場合、パラメータを調節  
