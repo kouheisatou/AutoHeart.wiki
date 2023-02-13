@@ -1,6 +1,4 @@
 # AutoHeart
-
-## 概要
 YouTubeのハートボタンを自動で押してくれるツール
 ![スクリーンショット 2023-02-13 17 52 06](https://user-images.githubusercontent.com/66210238/218412786-a6049ff0-1261-4423-8b57-df1626b8aaf6.png)
 
