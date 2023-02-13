@@ -11,13 +11,13 @@ mac_arm [AutoHeart-macos-arm64-1.0.0.jar](https://github.com/kouheisatou/AutoHea
 
 ## 操作方法
 ### 1. 自動クリック領域を設定  
-![1](https://user-images.githubusercontent.com/66210238/218413929-fc1ebb78-305d-4a37-b833-663395696829.gif)
+![1](https://user-images.githubusercontent.com/66210238/218418354-2a329719-74af-438f-a274-9e6350b77a56.gif)
 
 ### 2. クリック対象画像をキャプチャ  
-![2](https://user-images.githubusercontent.com/66210238/218416661-2df14d51-d772-4d51-8f0e-87aa9f596458.gif)
+![2](https://user-images.githubusercontent.com/66210238/218418326-e21f7947-b412-4251-9478-55bb7cb528e7.gif)
 
 ### 3. 画像認識テスト  
-![3](https://user-images.githubusercontent.com/66210238/218416569-857fe694-bfd5-44ad-87db-9e058bb396a6.gif)
+![3](https://user-images.githubusercontent.com/66210238/218418294-9450f7db-985c-45c1-8227-e7f914c5f111.gif)
 
 ### 4. (Option) パラメータを変更  
 3でうまく対象を認識しない場合、パラメータを調節  
@@ -26,8 +26,8 @@ mac_arm [AutoHeart-macos-arm64-1.0.0.jar](https://github.com/kouheisatou/AutoHea
 ![スクリーンショット 2023-02-13 17 58 02](https://user-images.githubusercontent.com/66210238/218414240-67651df5-5184-4a70-9c79-e53bc59af814.png)
 
 ### 5. 自動クリック開始  
-![5](https://user-images.githubusercontent.com/66210238/218414054-015cbd76-2e0e-406e-8788-88a7f159a062.gif)
+![5](https://user-images.githubusercontent.com/66210238/218418261-8214663d-6920-49b3-85ed-d36a13beb8ac.gif)
 
 ### 6. 自動クリック終了  
 自動クリック領域の外にマウスカーソルを持っていくと終了  
-![6](https://user-images.githubusercontent.com/66210238/218414083-d298ad9b-6fb0-48df-9a83-6f390d53a5da.gif)
+![6](https://user-images.githubusercontent.com/66210238/218418237-98cd2439-e369-411f-94fd-0615ab0a69e1.gif)
