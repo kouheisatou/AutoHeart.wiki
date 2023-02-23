@@ -4,7 +4,7 @@ YouTubeのハートボタンを自動で押してくれるツール
 
 ## ダウンロード
 [AutoHeart-macos-x64-1.0.1.dmg](https://github.com/kouheisatou/AutoHeart/releases/download/1.0.1/AutoHeart-macos-x64-1.0.1.dmg)  
-[AutoHeart-macos-x64-1.0.1.dmg](https://github.com/kouheisatou/AutoHeart/releases/download/1.0.1/AutoHeart-macos-x64-1.0.1.dmg)  
+[AutoHeart-macos-arm64-1.0.1.dmg](https://github.com/kouheisatou/AutoHeart/releases/download/1.0.1/AutoHeart-macos-arm64-1.0.1.dmg)  
 [AutoHeart-windows-x64-1.0.1.zip](https://github.com/kouheisatou/AutoHeart/releases/download/1.0.1/AutoHeart-windows-x64-1.0.1.zip)  
 [免責事項]  
 当ソフトウェアに起因するいかなる損害に対しても開発者は責任を負いません。自己責任でお願いします。ダウンロードした場合はこれに同意したとみなします。
